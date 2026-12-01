@@ -1,0 +1,11 @@
+Bu klasördeki ses efektleri ve ../muzik klasöründeki parçalar CC0 (kamu malı) lisanslıdır,
+opengameart.org üzerinden alınmıştır. Atıf zorunlu değildir; teşekkür olarak kaynaklar:
+
+Ses efektleri
+- Kenney (kenney.nl): New Platformer Pack, Interface Sounds, Digital Audio, RPG Audio, Music Jingles
+- "100 CC0 SFX" (opengameart.org/content/100-cc0-sfx)
+
+Müzik
+- "Wacky Workings" ve "Wacky Idlings" - Fupi
+- "Banana Track" - skrjablin
+- "The Fridge is Hungry" - congusbongus
