@@ -12,7 +12,7 @@ Mahalle temalı, kart seçimli, 4 kişilik koşu oyunu.
 
 ---
 
-**Nasıl gider:** kamera lideri izler, çerçevenin dışında kalan elenir, son kalan turu alır. Her turdan sonra 3 karttan birini seçip kendi build'ini kurarsın.
+**Nasıl gider:** kapalı pistte dönersiniz: üstten sağa, alttan sola, sonra tırmanıp aynı yere. Kamera lideri izler, geride kalıp çerçeveden taşan elenir, son kalan turu alır. Her turdan sonra 3 karttan birini seçip kendi build'ini kurarsın.
 
 | Tuş | Ne yapar |
 | --- | --- |
